@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, useCallback, memo } from 'react'
 import { motion, useSpring, useTransform, useMotionValue, AnimatePresence } from 'framer-motion'
-import './App.css'
+
 
 // --- i18n Dictionary ---
 const translations = {
