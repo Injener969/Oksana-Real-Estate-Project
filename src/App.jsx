@@ -119,11 +119,11 @@ function App() {
 
       {/* Social Float (Скилл №41) */}
       <div className="social-float">
-        <a href="https://t.me/oksana_realty" target="_blank" rel="noreferrer" className="social-icon" title="Telegram">
+        <a href="https://t.me/OksanaS_Fortuna" target="_blank" rel="noreferrer" className="social-icon telegram" title="Написать в Telegram">
           <span>TG</span>
         </a>
-        {/* Кнопка прямого звонка: скрывает номер до клика */}
-        <a href="tel:+79212234567" className="social-icon phone" title="Позвонить Оксане">
+        {/* Кнопка звонка: номер скрыт в тексте, активен при клике (tel:) */}
+        <a href="tel:+79637477727" className="social-icon phone" title="Позвонить Оксане">
           <span>📞</span>
         </a>
       </div>
@@ -233,6 +233,10 @@ function App() {
       <footer className="section-padding" style={{ textAlign: 'center', borderTop: '1px solid var(--border-light)' }}>
         <p><strong>Оксана | ВАШ ЭКСПЕРТ</strong></p>
         <p style={{ color: 'var(--text-secondary)', marginTop: '10px' }}>Петрозаводск, Республика Карелия</p>
+        <div style={{ marginTop: '15px', display: 'flex', flexDirection: 'column', gap: '5px', fontSize: '0.9rem' }}>
+          <a href="tel:+79637477727" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>+7 (963) 747-77-27</a>
+          <a href="https://t.me/OksanaS_Fortuna" target="_blank" rel="noreferrer" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>@OksanaS_Fortuna</a>
+        </div>
         <p style={{ fontSize: '0.8rem', marginTop: '20px', opacity: 0.5 }}>© {new Date().getFullYear()} Все права защищены</p>
       </footer>
 

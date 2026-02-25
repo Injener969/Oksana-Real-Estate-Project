@@ -122,28 +122,58 @@ body {
 /* --- Social Links (Floating) --- */
 .social-float {
   position: fixed;
-  bottom: 30px;
-  right: 30px;
+  top: 45%; /* Чуть выше середины экрана, как просил Шеф */
+  right: 25px;
+  transform: translateY(-50%);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 15px;
   z-index: 1000;
 }
 
 .social-icon {
-  width: 50px;
-  height: 50px;
-  background: var(--bg-card);
+  width: 55px;
+  height: 55px;
+  background: rgba(30, 41, 59, 0.9);
   backdrop-filter: var(--glass-blur);
   border: 1px solid var(--border-light);
-  border-radius: 50%;
+  border-radius: 18px; /* Более современные углы */
   display: flex;
   align-items: center;
   justify-content: center;
   color: #fff;
   text-decoration: none;
-  font-size: 1.2rem;
-  transition: transform 0.3s ease;
+  font-size: 1.4rem;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon:hover {
+  transform: scale(1.15) rotate(5deg);
+  border-color: var(--accent-blue);
+}
+
+.social-icon.phone {
+  background: linear-gradient(135deg, #10b981, #059669);
+  animation: pulse-phone-glow 2.5s infinite;
+}
+
+.social-icon.telegram {
+  background: linear-gradient(135deg, #0088cc, #0077b5);
+  animation: pulse-tg-glow 2.5s infinite;
+  animation-delay: 1.2s; /* Чтобы пульсировали не синхронно */
+}
+
+@keyframes pulse-phone-glow {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); transform: scale(1); }
+  50% { box-shadow: 0 0 20px 10px rgba(16, 185, 129, 0); transform: scale(1.05); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); transform: scale(1); }
+}
+
+@keyframes pulse-tg-glow {
+  0% { box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.6); transform: scale(1); }
+  50% { box-shadow: 0 0 20px 10px rgba(0, 136, 204, 0); transform: scale(1.05); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 136, 204, 0); transform: scale(1); }
 }
 
 .social-icon.phone {
